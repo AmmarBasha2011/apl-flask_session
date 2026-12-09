@@ -1,20 +1,20 @@
 {
-  "name": "flask_session",
-  "package": "Flask-Session",
-  "version": "1.0.0",
-  "title": "مكتبة flask_session — مكتبة flask_session للغة APL للغة APL",
-  "description": "مكتبة flask_session للغة APL. كلمات عربية للغة APL تلف حزمة flask_session.",
-  "entry": "flask_session_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "Flask-Session"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flask_session"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flask_session"
+ "name": "flask_session",
+ "package": "Flask-Session",
+ "version": "1.0.0",
+ "title": "مكتبة flask_session للغة APL",
+ "description": "مكتبة flask_session للغة APL. كلمات عربية للغة APL تلف حزمة flask_session.",
+ "entry": "flask_session_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "Flask-Session"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flask_session"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flask_session"
 }
